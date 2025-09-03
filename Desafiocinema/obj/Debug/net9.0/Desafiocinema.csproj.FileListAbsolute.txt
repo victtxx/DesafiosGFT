@@ -1,0 +1,14 @@
+C:\Desafiocinema\bin\Debug\net9.0\Desafiocinema.exe
+C:\Desafiocinema\bin\Debug\net9.0\Desafiocinema.deps.json
+C:\Desafiocinema\bin\Debug\net9.0\Desafiocinema.runtimeconfig.json
+C:\Desafiocinema\bin\Debug\net9.0\Desafiocinema.dll
+C:\Desafiocinema\bin\Debug\net9.0\Desafiocinema.pdb
+C:\Desafiocinema\obj\Debug\net9.0\Desafiocinema.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desafiocinema\obj\Debug\net9.0\Desafiocinema.AssemblyInfoInputs.cache
+C:\Desafiocinema\obj\Debug\net9.0\Desafiocinema.AssemblyInfo.cs
+C:\Desafiocinema\obj\Debug\net9.0\Desafiocinema.csproj.CoreCompileInputs.cache
+C:\Desafiocinema\obj\Debug\net9.0\Desafiocinema.dll
+C:\Desafiocinema\obj\Debug\net9.0\refint\Desafiocinema.dll
+C:\Desafiocinema\obj\Debug\net9.0\Desafiocinema.pdb
+C:\Desafiocinema\obj\Debug\net9.0\Desafiocinema.genruntimeconfig.cache
+C:\Desafiocinema\obj\Debug\net9.0\ref\Desafiocinema.dll

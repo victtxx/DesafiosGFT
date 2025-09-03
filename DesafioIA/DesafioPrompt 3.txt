@@ -1,0 +1,15 @@
+Desafio 3:
+
+Prompt:
+
+Crie em C# uma classe para gerenciar uma reserva de hotel com os seguintes requisitos:
+
+O quarto deve ser o número 305, com preço por noite de R$200,00 e número de hóspedes 2.
+
+A classe deve permitir acessar e modificar os dados da reserva, garantindo validação para que o preço e o número de hóspedes sejam sempre positivos.
+
+Inclua um método para calcular o custo total da reserva (preço por noite * número de noites).
+
+O código deve conter comentários explicativos e seguir boas práticas de programação orientada a objetos (POO).
+
+Escreva o código completo em um programa console C#.

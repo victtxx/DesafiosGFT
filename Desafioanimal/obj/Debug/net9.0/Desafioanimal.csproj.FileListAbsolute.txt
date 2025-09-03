@@ -1,0 +1,14 @@
+C:\Desafioanimal\bin\Debug\net9.0\Desafioanimal.exe
+C:\Desafioanimal\bin\Debug\net9.0\Desafioanimal.deps.json
+C:\Desafioanimal\bin\Debug\net9.0\Desafioanimal.runtimeconfig.json
+C:\Desafioanimal\bin\Debug\net9.0\Desafioanimal.dll
+C:\Desafioanimal\bin\Debug\net9.0\Desafioanimal.pdb
+C:\Desafioanimal\obj\Debug\net9.0\Desafioanimal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desafioanimal\obj\Debug\net9.0\Desafioanimal.AssemblyInfoInputs.cache
+C:\Desafioanimal\obj\Debug\net9.0\Desafioanimal.AssemblyInfo.cs
+C:\Desafioanimal\obj\Debug\net9.0\Desafioanimal.csproj.CoreCompileInputs.cache
+C:\Desafioanimal\obj\Debug\net9.0\Desafioanimal.dll
+C:\Desafioanimal\obj\Debug\net9.0\refint\Desafioanimal.dll
+C:\Desafioanimal\obj\Debug\net9.0\Desafioanimal.pdb
+C:\Desafioanimal\obj\Debug\net9.0\Desafioanimal.genruntimeconfig.cache
+C:\Desafioanimal\obj\Debug\net9.0\ref\Desafioanimal.dll

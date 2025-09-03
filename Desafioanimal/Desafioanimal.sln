@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Desafioanimal", "Desafioanimal.csproj", "{994560B7-5087-B120-5C05-978853D51814}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{994560B7-5087-B120-5C05-978853D51814}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{994560B7-5087-B120-5C05-978853D51814}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{994560B7-5087-B120-5C05-978853D51814}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{994560B7-5087-B120-5C05-978853D51814}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {04E5F4EB-FD31-4FEB-88BB-C88BDEBE5C41}
+	EndGlobalSection
+EndGlobal
